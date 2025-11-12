@@ -1,0 +1,21 @@
+# Core UI
+streamlit
+
+# Data handling
+numpy
+pandas
+
+# Database
+SQLAlchemy
+pymysql
+
+# LangChain and LLM
+langchain
+langchain-community
+langchain-google-genai
+
+# Regular Expressions
+re
+
+# dot Environment
+python-dotenv
